@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Franke — disane.dev</title>
+  <meta name="description" content="Marco Franke (Disane) — Senior Frontend Developer, homelab enthusiast, open-source maintainer. Find my tech blog, portfolio and projects here.">
+  <link rel="canonical" href="https://disane.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marco Franke — disane.dev">
+  <meta property="og:description" content="Senior Frontend Developer, homelab nerd, open-source maintainer. Blog, portfolio, projects.">
+  <meta property="og:url" content="https://disane.dev/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Marco Franke — disane.dev">
+  <meta name="twitter:description" content="Senior Frontend Developer, homelab nerd, open-source maintainer. Blog, portfolio, projects.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marco Franke",
+    "alternateName": "Disane",
+    "url": "https://disane.dev/",
+    "jobTitle": "Senior Frontend Developer",
+    "sameAs": [
+      "https://blog.disane.dev/",
+      "https://portfolio.disane.dev/",
+      "https://github.com/Disane87",
+      "https://twitter.com/disane1987",
+      "https://twitch.tv/disane87",
+      "https://instagram.com/disane87.tv"
+    ],
+    "description": "Senior Frontend Developer since 2007. Writes a tech blog about homelab, automation, TypeScript, Home Assistant and 3D printing."
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark light; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(ellipse at top, #1a0a2e 0%, #0a0a1a 60%, #05050f 100%);
+      color: #e8e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 680px;
+      width: 100%;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #9C1381;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+      background: linear-gradient(120deg, #fff 0%, #c99cd6 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .tagline {
+      font-size: 1.1rem;
+      color: #b0b0c0;
+      margin-bottom: 2rem;
+    }
+    .intro {
+      color: #d0d0e0;
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+    @media (max-width: 520px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+    .card {
+      display: block;
+      padding: 1.25rem 1.25rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(156, 19, 129, 0.25);
+      border-radius: 10px;
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover, .card:focus {
+      transform: translateY(-2px);
+      border-color: #9C1381;
+      background: rgba(156, 19, 129, 0.1);
+    }
+    .card .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #9C1381;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .card .title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .card .desc {
+      font-size: 0.9rem;
+      color: #a0a0b5;
+    }
+    .card.featured {
+      grid-column: 1 / -1;
+      border-color: rgba(156, 19, 129, 0.5);
+      background: linear-gradient(135deg, rgba(156, 19, 129, 0.12), rgba(156, 19, 129, 0.02));
+    }
+    h2 {
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #7a7a90;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    ul.social {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.95rem;
+    }
+    ul.social a {
+      color: #c0c0d0;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding-bottom: 1px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    ul.social a:hover {
+      color: #fff;
+      border-color: #9C1381;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.8rem;
+      color: #60607a;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">disane.dev</p>
+    <h1>Hi, ich bin Marco Franke.</h1>
+    <p class="tagline">Senior Frontend Developer · Homelab-Nerd · Open-Source-Maintainer</p>
+
+    <p class="intro">Seit 2007 beruflich in der Softwareentwicklung unterwegs. TypeScript, Angular, Node.js — und in der Freizeit Homelab, Home Assistant, 3D-Druck und viel zu viele ESP32. Schreibe über all das auf meinem Blog.</p>
+
+    <nav class="cards" aria-label="Main links">
+      <a class="card featured" href="https://blog.disane.dev/">
+        <span class="label">→ Tech-Blog</span>
+        <span class="title">blog.disane.dev</span>
+        <span class="desc">Tutorials &amp; Erfahrungsberichte: Homelab, Automation, TypeScript, Home Assistant, 3D-Druck. DE &amp; EN.</span>
+      </a>
+      <a class="card" href="https://portfolio.disane.dev/">
+        <span class="label">→ Portfolio</span>
+        <span class="title">portfolio.disane.dev</span>
+        <span class="desc">Beruflicher Werdegang, Skills &amp; Projekte.</span>
+      </a>
+      <a class="card" href="https://github.com/Disane87">
+        <span class="label">→ GitHub</span>
+        <span class="title">@Disane87</span>
+        <span class="desc">Spoolman-HA, Docudigger, Scrape-dojo, MCP-Server &amp; mehr.</span>
+      </a>
+    </nav>
+
+    <h2>Social</h2>
+    <ul class="social">
+      <li><a href="mailto:hi@disane.dev">hi@disane.dev</a></li>
+      <li><a href="https://twitter.com/disane1987">X / Twitter</a></li>
+      <li><a href="https://twitch.tv/disane87">Twitch</a></li>
+      <li><a href="https://instagram.com/disane87.tv">Instagram</a></li>
+    </ul>
+
+    <footer>
+      © Marco Franke · Germany
+    </footer>
+  </main>
+</body>
+</html>
